@@ -1,0 +1,75 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# SQLite Database
+
+*.db
+*.sqlite3
+
+# Environment Variables
+
+.env
+
+# Logs
+
+*.log
+
+# Traces
+
+observability/traces/*.json
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Build
+
+build/
+dist/
+*.egg-info/
+
+# Coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Docker
+
+docker_data/
+
+# LangSmith
+
+.langsmith/
+
+# Temporary
+
+tmp/
+temp/
+
+# Secrets
+
+secrets.json
+credentials.json

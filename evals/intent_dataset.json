@@ -1,0 +1,106 @@
+[
+  {
+    "query":"Where is my order?",
+    "expected_intent":"order_status"
+  },
+  {
+    "query":"Track order O1001",
+    "expected_intent":"order_status"
+  },
+  {
+    "query":"Has my package shipped?",
+    "expected_intent":"order_status"
+  },
+  {
+    "query":"Delivery status",
+    "expected_intent":"order_status"
+  },
+  {
+    "query":"When will my order arrive?",
+    "expected_intent":"order_status"
+  },
+
+  {
+    "query":"What is the price of Electronics Product 8?",
+    "expected_intent":"product_query"
+  },
+  {
+    "query":"Do you have Sports Product 10?",
+    "expected_intent":"product_query"
+  },
+  {
+    "query":"Check stock for Books Product 12",
+    "expected_intent":"product_query"
+  },
+  {
+    "query":"Product details",
+    "expected_intent":"product_query"
+  },
+  {
+    "query":"Is this item available?",
+    "expected_intent":"product_query"
+  },
+
+  {
+    "query":"I want a refund",
+    "expected_intent":"return_request"
+  },
+  {
+    "query":"Can I return this order?",
+    "expected_intent":"return_request"
+  },
+  {
+    "query":"Return my item",
+    "expected_intent":"return_request"
+  },
+  {
+    "query":"Exchange request",
+    "expected_intent":"return_request"
+  },
+  {
+    "query":"Refund status",
+    "expected_intent":"return_request"
+  },
+
+  {
+    "query":"Recommend something",
+    "expected_intent":"recommendation"
+  },
+  {
+    "query":"Suggest electronics",
+    "expected_intent":"recommendation"
+  },
+  {
+    "query":"Best products under 100",
+    "expected_intent":"recommendation"
+  },
+  {
+    "query":"Popular items",
+    "expected_intent":"recommendation"
+  },
+  {
+    "query":"What should I buy?",
+    "expected_intent":"recommendation"
+  },
+
+  {
+    "query":"Hello",
+    "expected_intent":"unknown"
+  },
+  {
+    "query":"Good morning",
+    "expected_intent":"unknown"
+  },
+  {
+    "query":"Thanks",
+    "expected_intent":"unknown"
+  },
+  {
+    "query":"Nice website",
+    "expected_intent":"unknown"
+  },
+  {
+    "query":"How are you?",
+    "expected_intent":"unknown"
+  }
+]
